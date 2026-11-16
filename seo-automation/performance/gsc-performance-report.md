@@ -2,7 +2,7 @@
 
 Status: data_available
 
-Processed data range: 2026-10-11 to 2026-11-07
+Processed data range: 2026-10-18 to 2026-11-14
 
 - Clicks: 1
 - Impressions: 4

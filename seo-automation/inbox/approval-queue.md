@@ -1,6 +1,6 @@
 # OliveHorse SEO approval queue
 
-Generated: 2026-11-09T11:57:13.136Z
+Generated: 2026-11-16T11:54:24.182Z
 
 These are review candidates, not approved business claims. A topic approval permits drafting only. A draft still needs separate user confirmation before it may be published.
 
@@ -50,6 +50,30 @@ These are review candidates, not approved business claims. A topic approval perm
 
 - Primary keyword: Teen Karate and Fitness Programme
 - Audience: Teens 13-18 and their parents
+- Location: Mumbai
+- Evidence: qualitative_ai_recommendation
+- Suggested action: approve for drafting, reject, or needs review
+
+## idea-1794829998027-48b7: What to Expect from a Kids Beginner Karate Programme in Santacruz
+
+- Primary keyword: kids beginner karate Santacruz
+- Audience: Parents of children
+- Location: Santacruz
+- Evidence: qualitative_ai_recommendation
+- Suggested action: approve for drafting, reject, or needs review
+
+## idea-1794829998028-bf4e: How a Women’s Weekend Self-Defence Course in Santacruz Supports Personal Safety
+
+- Primary keyword: women self defence course Santacruz
+- Audience: Women
+- Location: Santacruz
+- Evidence: qualitative_ai_recommendation
+- Suggested action: approve for drafting, reject, or needs review
+
+## idea-1794829998028-bed9: Organising School and Corporate Self-Defence Workshops in Mumbai: A Guide for Institutions
+
+- Primary keyword: school corporate self defence workshops Mumbai
+- Audience: Schools and organisations
 - Location: Mumbai
 - Evidence: qualitative_ai_recommendation
 - Suggested action: approve for drafting, reject, or needs review

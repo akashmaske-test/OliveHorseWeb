@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T11:57:13.136Z",
+  "generated_at": "2026-11-16T11:54:24.182Z",
   "status": "awaiting_human_approval",
   "notice": "These are review candidates, not approved business claims. A topic approval permits drafting only. A draft still needs separate user confirmation before it may be published.",
   "topics": [
@@ -129,6 +129,72 @@
       "target_audience": "Teens 13-18 and their parents",
       "target_location": "Mumbai",
       "why_it_matters": "Combines cardio, strength, and self-defense skills, promoting holistic health and confidence.",
+      "evidence": "qualitative_ai_recommendation",
+      "supporting_gsc_queries": [],
+      "related_existing_pages": [
+        "/"
+      ],
+      "approval_status": "pending",
+      "requires_human_claim_review": true
+    },
+    {
+      "id": "idea-1794829998027-48b7",
+      "title": "What to Expect from a Kids Beginner Karate Programme in Santacruz",
+      "primary_keyword": "kids beginner karate Santacruz",
+      "supporting_keywords": [
+        "children karate classes",
+        "kids martial arts Santacruz",
+        "beginner karate for children"
+      ],
+      "search_intent": "Informational",
+      "funnel_stage": "Awareness",
+      "target_audience": "Parents of children",
+      "target_location": "Santacruz",
+      "why_it_matters": "Aligns with the verified Kids Beginner Karate Programme and helps parents understand what the programme involves before enrolling.",
+      "evidence": "qualitative_ai_recommendation",
+      "supporting_gsc_queries": [],
+      "related_existing_pages": [
+        "/"
+      ],
+      "approval_status": "pending",
+      "requires_human_claim_review": true
+    },
+    {
+      "id": "idea-1794829998028-bf4e",
+      "title": "How a Women’s Weekend Self-Defence Course in Santacruz Supports Personal Safety",
+      "primary_keyword": "women self defence course Santacruz",
+      "supporting_keywords": [
+        "weekend self defence",
+        "women's safety training",
+        "self defence for women Mumbai"
+      ],
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_audience": "Women",
+      "target_location": "Santacruz",
+      "why_it_matters": "Directly reflects the verified Women’s Weekend Self-Defence Course and addresses local demand for women's safety content.",
+      "evidence": "qualitative_ai_recommendation",
+      "supporting_gsc_queries": [],
+      "related_existing_pages": [
+        "/"
+      ],
+      "approval_status": "pending",
+      "requires_human_claim_review": true
+    },
+    {
+      "id": "idea-1794829998028-bed9",
+      "title": "Organising School and Corporate Self-Defence Workshops in Mumbai: A Guide for Institutions",
+      "primary_keyword": "school corporate self defence workshops Mumbai",
+      "supporting_keywords": [
+        "self defence workshop for schools",
+        "corporate safety training",
+        "group self defence Mumbai"
+      ],
+      "search_intent": "Commercial Investigation",
+      "funnel_stage": "Consideration",
+      "target_audience": "Schools and organisations",
+      "target_location": "Mumbai",
+      "why_it_matters": "Matches the verified School and Corporate Self-Defence Workshops service and the recommendation to create audience-specific materials for institutions.",
       "evidence": "qualitative_ai_recommendation",
       "supporting_gsc_queries": [],
       "related_existing_pages": [
