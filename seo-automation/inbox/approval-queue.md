@@ -1,6 +1,6 @@
 # OliveHorse SEO approval queue
 
-Generated: 2026-11-16T11:54:24.182Z
+Generated: 2026-11-23T13:29:17.300Z
 
 These are review candidates, not approved business claims. A topic approval permits drafting only. A draft still needs separate user confirmation before it may be published.
 
@@ -54,27 +54,19 @@ These are review candidates, not approved business claims. A topic approval perm
 - Evidence: qualitative_ai_recommendation
 - Suggested action: approve for drafting, reject, or needs review
 
-## idea-1794829998027-48b7: What to Expect from a Kids Beginner Karate Programme in Santacruz
+## idea-1795440471383-80d2: Karate Belt Examination Preparation in Santacruz: What Parents and Students Should Know
 
-- Primary keyword: kids beginner karate Santacruz
-- Audience: Parents of children
-- Location: Santacruz
+- Primary keyword: karate belt examination preparation Santacruz
+- Audience: Parents of kids and teenagers; adult karate students
+- Location: Santacruz, Mumbai
 - Evidence: qualitative_ai_recommendation
 - Suggested action: approve for drafting, reject, or needs review
 
-## idea-1794829998028-bf4e: How a Women’s Weekend Self-Defence Course in Santacruz Supports Personal Safety
+## idea-1795440471383-9466: Private One-to-One Karate Training in Santacruz: Is Personal Coaching Right for You?
 
-- Primary keyword: women self defence course Santacruz
-- Audience: Women
-- Location: Santacruz
-- Evidence: qualitative_ai_recommendation
-- Suggested action: approve for drafting, reject, or needs review
-
-## idea-1794829998028-bed9: Organising School and Corporate Self-Defence Workshops in Mumbai: A Guide for Institutions
-
-- Primary keyword: school corporate self defence workshops Mumbai
-- Audience: Schools and organisations
-- Location: Mumbai
+- Primary keyword: private karate training Santacruz
+- Audience: Adults, teenagers, and parents evaluating personalised training options
+- Location: Santacruz, Mumbai
 - Evidence: qualitative_ai_recommendation
 - Suggested action: approve for drafting, reject, or needs review
 
