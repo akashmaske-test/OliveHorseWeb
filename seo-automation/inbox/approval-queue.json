@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T13:29:17.300Z",
+  "generated_at": "2026-11-30T14:13:10.415Z",
   "status": "awaiting_human_approval",
   "notice": "These are review candidates, not approved business claims. A topic approval permits drafting only. A draft still needs separate user confirmation before it may be published.",
   "topics": [
@@ -129,50 +129,6 @@
       "target_audience": "Teens 13-18 and their parents",
       "target_location": "Mumbai",
       "why_it_matters": "Combines cardio, strength, and self-defense skills, promoting holistic health and confidence.",
-      "evidence": "qualitative_ai_recommendation",
-      "supporting_gsc_queries": [],
-      "related_existing_pages": [
-        "/"
-      ],
-      "approval_status": "pending",
-      "requires_human_claim_review": true
-    },
-    {
-      "id": "idea-1795440471383-80d2",
-      "title": "Karate Belt Examination Preparation in Santacruz: What Parents and Students Should Know",
-      "primary_keyword": "karate belt examination preparation Santacruz",
-      "supporting_keywords": [
-        "belt exam preparation Mumbai",
-        "karate grading preparation",
-        "kids karate belt test"
-      ],
-      "search_intent": "informational",
-      "funnel_stage": "consideration",
-      "target_audience": "Parents of kids and teenagers; adult karate students",
-      "target_location": "Santacruz, Mumbai",
-      "why_it_matters": "Explains how belt examination preparation fits into karate training and helps families understand what to expect without making unsupported claims about outcomes.",
-      "evidence": "qualitative_ai_recommendation",
-      "supporting_gsc_queries": [],
-      "related_existing_pages": [
-        "/"
-      ],
-      "approval_status": "pending",
-      "requires_human_claim_review": true
-    },
-    {
-      "id": "idea-1795440471383-9466",
-      "title": "Private One-to-One Karate Training in Santacruz: Is Personal Coaching Right for You?",
-      "primary_keyword": "private karate training Santacruz",
-      "supporting_keywords": [
-        "one-to-one karate coaching Mumbai",
-        "personal karate lessons Santacruz",
-        "adult private karate training"
-      ],
-      "search_intent": "commercial investigation",
-      "funnel_stage": "consideration",
-      "target_audience": "Adults, teenagers, and parents evaluating personalised training options",
-      "target_location": "Santacruz, Mumbai",
-      "why_it_matters": "Clarifies the purpose and suitability of private karate training for people comparing formats, while staying focused on verified service availability.",
       "evidence": "qualitative_ai_recommendation",
       "supporting_gsc_queries": [],
       "related_existing_pages": [

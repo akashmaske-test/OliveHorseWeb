@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-23T13:27:32.887Z",
+  "generated_at": "2026-11-30T14:10:44.092Z",
   "status": "data_available",
   "requested_date_range": {
-    "startDate": "2026-10-25",
-    "endDate": "2026-11-21"
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-28"
   },
   "data_delay_days": 2,
   "totals": {
     "clicks": 1,
-    "impressions": 2,
-    "ctr": 0.5,
-    "average_position": 8
+    "impressions": 3,
+    "ctr": 0.3333333333333333,
+    "average_position": 7.666666666666667
   },
   "top_pages_by_impressions": [
     {
       "page": "https://olivehorsefitness.vercel.app/",
       "clicks": 1,
-      "impressions": 1,
-      "ctr": 1,
-      "average_position": 8
+      "impressions": 2,
+      "ctr": 0.5,
+      "average_position": 7.5
     },
     {
       "page": "https://olivehorsefitness.vercel.app/blog/women-s-weekend-self-defence-course/",

@@ -1,6 +1,6 @@
 # OliveHorse SEO approval queue
 
-Generated: 2026-11-23T13:29:17.300Z
+Generated: 2026-11-30T14:13:10.415Z
 
 These are review candidates, not approved business claims. A topic approval permits drafting only. A draft still needs separate user confirmation before it may be published.
 
@@ -51,22 +51,6 @@ These are review candidates, not approved business claims. A topic approval perm
 - Primary keyword: Teen Karate and Fitness Programme
 - Audience: Teens 13-18 and their parents
 - Location: Mumbai
-- Evidence: qualitative_ai_recommendation
-- Suggested action: approve for drafting, reject, or needs review
-
-## idea-1795440471383-80d2: Karate Belt Examination Preparation in Santacruz: What Parents and Students Should Know
-
-- Primary keyword: karate belt examination preparation Santacruz
-- Audience: Parents of kids and teenagers; adult karate students
-- Location: Santacruz, Mumbai
-- Evidence: qualitative_ai_recommendation
-- Suggested action: approve for drafting, reject, or needs review
-
-## idea-1795440471383-9466: Private One-to-One Karate Training in Santacruz: Is Personal Coaching Right for You?
-
-- Primary keyword: private karate training Santacruz
-- Audience: Adults, teenagers, and parents evaluating personalised training options
-- Location: Santacruz, Mumbai
 - Evidence: qualitative_ai_recommendation
 - Suggested action: approve for drafting, reject, or needs review
 
