@@ -1,31 +1,24 @@
 {
-  "generated_at": "2026-11-30T14:10:44.092Z",
+  "generated_at": "2026-12-07T13:58:52.346Z",
   "status": "data_available",
   "requested_date_range": {
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-28"
+    "startDate": "2026-11-08",
+    "endDate": "2026-12-05"
   },
   "data_delay_days": 2,
   "totals": {
-    "clicks": 1,
-    "impressions": 3,
-    "ctr": 0.3333333333333333,
-    "average_position": 7.666666666666667
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "average_position": 7
   },
   "top_pages_by_impressions": [
     {
       "page": "https://olivehorsefitness.vercel.app/",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "average_position": 7.5
-    },
-    {
-      "page": "https://olivehorsefitness.vercel.app/blog/women-s-weekend-self-defence-course/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "average_position": 8
+      "average_position": 7
     }
   ],
   "note": "Search Console reports processed search performance, not real-time visits or causal impact from a single article."
